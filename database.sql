@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS uat_db
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE uat_db;
+
+-- Tabel buku tamu
+CREATE TABLE IF NOT EXISTS messages (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nama VARCHAR(100) NOT NULL,
+  pesan TEXT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Tabel counter klik (selalu 1 baris)
+CREATE TABLE IF NOT EXISTS clicks (
+  id TINYINT PRIMARY KEY DEFAULT 1,
+  total INT NOT NULL DEFAULT 0
+);
+INSERT IGNORE INTO clicks (id, total) VALUES (1, 0);
