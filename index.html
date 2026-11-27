@@ -1,0 +1,44 @@
+cat > index.html << 'EOF'
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Web - Staging Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Staging Environment</h1>
+        <p>Halaman ini digunakan untuk keperluan UAT.</p>
+    </header>
+
+    <main>
+        <section id="status">
+            <h2>Status Aplikasi</h2>
+            <p id="env-status">Memuat status environment...</p>
+        </section>
+
+        <section id="form-section">
+            <h2>Form Uji Coba</h2>
+            <form id="demo-form">
+                <label for="name">Nama:</label>
+                <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="nama@email.com">
+
+                <button type="submit">Kirim</button>
+            </form>
+            <p id="form-message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Simple Web App. Staging Build.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+EOF
